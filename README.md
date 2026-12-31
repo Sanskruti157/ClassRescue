@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ClassRescue 🏫
 
 A live timetable coordination dashboard for college coordinators. Built with React + Vite + Tailwind CSS and powered by the Gemini AI API for natural-language disruption parsing.
@@ -52,3 +53,7 @@ src/
 1. `"Patil sir is on leave after 11"` → Deshmukh replaces Patil for SY-B DSA at 11-12
 2. `"Lab 2 PCs are down today"` → DBMS Lab moves to Lab 1 (12-1) or falls back
 3. `"Patil sir is absent today"` → Fixes both SY-A (10-11) and SY-B (11-12) DSA classes
+=======
+# ClassRescue
+ClassRescue – A smart classroom assistance platform designed to help students and faculty manage classroom activities, access resources, and improve academic coordination.
+>>>>>>> 8d98d43ba1fa9f9cfd8b72c0630c6ea4eb4e34d4
